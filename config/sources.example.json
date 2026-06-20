@@ -1,0 +1,77 @@
+{
+  "keywords": [
+    "AI",
+    "LLM",
+    "agent",
+    "free credits",
+    "API credits",
+    "student",
+    "grant",
+    "startup credits",
+    "免费 token",
+    "免费额度",
+    "学生认证",
+    "开发者福利",
+    "内测名额",
+    "注册送额度",
+    "训练营补贴",
+    "竞赛奖金"
+  ],
+  "sources": [
+    {
+      "name": "Hacker News AI",
+      "tier": "A",
+      "type": "hn_algolia",
+      "query": "AI LLM agents credits student"
+    },
+    {
+      "name": "GitHub AI Search",
+      "tier": "A",
+      "type": "github_search",
+      "query": "AI LLM agent free credits",
+      "days_back": 14
+    },
+    {
+      "name": "GitHub Trending Daily",
+      "tier": "A",
+      "type": "web_page",
+      "url": "https://github.com/trending?since=daily"
+    },
+    {
+      "name": "Product Hunt AI",
+      "tier": "A",
+      "type": "web_page",
+      "url": "https://www.producthunt.com/topics/artificial-intelligence"
+    },
+    {
+      "name": "GitHub Education",
+      "tier": "A",
+      "type": "web_page",
+      "url": "https://education.github.com/pack"
+    },
+    {
+      "name": "OpenAI News",
+      "tier": "A",
+      "type": "web_page",
+      "url": "https://openai.com/news/"
+    },
+    {
+      "name": "Anthropic News",
+      "tier": "A",
+      "type": "web_page",
+      "url": "https://www.anthropic.com/news"
+    },
+    {
+      "name": "Hugging Face Blog RSS",
+      "tier": "A",
+      "type": "rss",
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "name": "少数派 RSSHub",
+      "tier": "B",
+      "type": "rss",
+      "url": "https://rsshub.app/sspai/index"
+    }
+  ]
+}

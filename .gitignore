@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+data/
+outputs/
+
+__pycache__/
+*.pyc
+*.pyo
+
+*.log
+*.zip
+
+.venv/
+venv/
+node_modules/
